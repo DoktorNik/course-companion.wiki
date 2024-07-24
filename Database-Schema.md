@@ -1,3 +1,3 @@
-[Live Database Schema](https://dbdiagram.io/d/Course-Companion-668f1f8c9939893dae9bae22)
+[Live Database Schema](https://dbdiagram.io/d/Course-Companion-66a10de58b4bb5230e3cdcd6)
 
-![image](https://github.com/DoktorNik/course-companion/assets/84793192/8c55a530-4301-455d-b176-9a3a9d96981d)
+![image](https://github.com/user-attachments/assets/92f3e439-f05e-4842-a133-fc456a1843d1)
